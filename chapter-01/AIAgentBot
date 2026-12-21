@@ -1,0 +1,8 @@
+print("Hi,I am KrishBot")
+print("Can you tell about yourself?")
+name=input("What is your name ")
+goal=input("what is your goal ")
+skill=input("what is the skill you want to learn ")
+print(name,",to build",goal,"you need to start with learning",skill)
+print("your name",name, "has ",len(name),"letters")
+print("Nice talking to you,Start working on your skill")
